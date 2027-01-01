@@ -42,10 +42,10 @@ Publicados no npm e no GitHub Packages, no escopo `@centralmacatuba`:
 
 | Pacote | Versão |
 |---|---|
-| [`@centralmacatuba/api`](https://www.npmjs.com/package/@centralmacatuba/api) | 0.1.1 |
-| [`@centralmacatuba/cli`](https://www.npmjs.com/package/@centralmacatuba/cli) | 0.1.5 |
-| [`@centralmacatuba/mcp`](https://www.npmjs.com/package/@centralmacatuba/mcp) | 0.1.2 |
-| [`@centralmacatuba/api-lsp`](https://www.npmjs.com/package/@centralmacatuba/api-lsp) | 0.1.2 |
+| [`@centralmacatuba/api`](https://www.npmjs.com/package/@centralmacatuba/api) | 0.1.2 |
+| [`@centralmacatuba/cli`](https://www.npmjs.com/package/@centralmacatuba/cli) | 0.1.7 |
+| [`@centralmacatuba/mcp`](https://www.npmjs.com/package/@centralmacatuba/mcp) | 0.1.6 |
+| [`@centralmacatuba/api-lsp`](https://www.npmjs.com/package/@centralmacatuba/api-lsp) | 0.1.4 |
 | [`@centralmacatuba/status`](https://www.npmjs.com/package/@centralmacatuba/status) | 0.1.0 |
 
 ## Documentos legais
