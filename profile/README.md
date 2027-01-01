@@ -58,4 +58,4 @@ Política de privacidade, termos de uso e aviso legal globais do projeto estão 
 
 ## Licença
 
-Todos os direitos reservados. Veja o arquivo [LICENSE](LICENSE).
+Todos os direitos reservados. Veja o arquivo [LICENSE](../LICENSE).
